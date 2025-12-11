@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sun-system/static/css/main.4b4003ba.css",
+    "main.js": "/sun-system/static/js/main.c5def3c6.js",
+    "index.html": "/sun-system/index.html",
+    "main.4b4003ba.css.map": "/sun-system/static/css/main.4b4003ba.css.map",
+    "main.c5def3c6.js.map": "/sun-system/static/js/main.c5def3c6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4b4003ba.css",
+    "static/js/main.c5def3c6.js"
+  ]
+}
